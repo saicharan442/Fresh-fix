@@ -1,8 +1,8 @@
 // src/components/Navbar.jsx
 import { Link } from "react-router-dom";
 import logo from "../assets/logo.png";
-import user from "../assets/user_2.png";
-import troll from "../assets/troll_1.png";
+import user from "../assets/user.png";
+import troll from "../assets/troll.jpg";
 
 
 export default function Navbar() {
@@ -17,9 +17,7 @@ export default function Navbar() {
           />
           <Link to="/">Fresh & Fix</Link>
         </div>
-        <div className="nav-search">
-          <input type="text" placeholder="Search services..." />
-        </div>
+        
         <div className="nav-actions">
           <Link to="/trollpage">
             <img
@@ -50,10 +48,16 @@ export default function Navbar() {
 
       <style>{`
         .navbar {
+          top:0;
+          left:0;
+          right:0;
+          margin:0px;
           display: flex;
           align-items: center;
+          position: sticky;
+          z-index: 100;
           justify-content: space-between;
-          background-color: #2d2d2d;
+          background-color: #ffffff;
           padding: 12px 24px;
           color: white;
           box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
@@ -88,6 +92,7 @@ export default function Navbar() {
         .nav-actions{
           display: flex;
           align-items: center;
+          
         }
 
         .user-menu {

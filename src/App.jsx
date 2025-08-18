@@ -74,10 +74,6 @@ export default function App() {
               <Route path="/register" element={<Register />} />
               {/* Catch-all route for 404 */}
 
-            
-
-
-
               <Route path="*" element={<h2 style={{ textAlign: "center" }}>Page Not Found</h2>} />
             </Routes>
           </Suspense>
